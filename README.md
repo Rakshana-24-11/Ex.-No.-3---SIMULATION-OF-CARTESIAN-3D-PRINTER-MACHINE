@@ -50,16 +50,16 @@
 ## OUTPUT
 
 ## X Axis Assembly
-![alt text](251c280d-5977-43fb-bc0a-55018323aa9c.png)
+<img width="1037" height="566" alt="{656A5D0A-0C85-4C45-A880-B1B1CD4A4E77}" src="https://github.com/user-attachments/assets/af543898-cbcf-40f3-b1ff-ebccfe5ab1da" />
 
 ## Y Axis Assembly
-![alt text](8eaa23c5-a28b-4907-b305-eb717ef49d76.png)
+<img width="1047" height="577" alt="{F5178A9C-1390-48E0-8C42-31DA403D9B66}" src="https://github.com/user-attachments/assets/6cb7657c-e86b-425c-84d9-928d251da1c7" />
 
 ## Z Axis Assembly
-![alt text](bb04bab9-99d0-4e4d-b9f8-b9e4b45fa465.png)
+<img width="1043" height="581" alt="{8356362F-3545-483A-94C2-22E88405D7C7}" src="https://github.com/user-attachments/assets/ff5650f1-cd56-43f7-9bf7-ba840427158c" />
 
 ## Output:
-![alt text](<Screenshot 2026-03-16 132640.png>)
+<img width="1037" height="435" alt="{1B7029C6-3490-4F6E-AA9A-D90F3DB75718}" src="https://github.com/user-attachments/assets/216a27a0-d3ad-44a1-8755-a655856e2b96" />
 
 ### Name: Rakshana Priya P A
 ### Register Number:26018017
